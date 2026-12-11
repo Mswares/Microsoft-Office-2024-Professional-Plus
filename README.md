@@ -83,7 +83,7 @@ Check the troubleshooting documentation for possible solutions.
 
 ## Useful Resources
 
-- [Microsoft Office 2024 license]_(https://mswares.com/microsoft-office/microsoft-office-2024/).
+- [Microsoft Office 2024 license](https://mswares.com/microsoft-office/microsoft-office-2024/).
 - [For Live Support](https://mswares.com/)
 - [Microsoft Office Help](https://support.microsoft.com/office)
 
