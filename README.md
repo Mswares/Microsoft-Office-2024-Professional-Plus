@@ -83,10 +83,9 @@ Check the troubleshooting documentation for possible solutions.
 
 ## Useful Resources
 
-- [Microsoft Office](https://www.microsoft.com/microsoft-365)
-- [Microsoft Support](https://support.microsoft.com/)
+- [Microsoft Office 2024 license]_(https://mswares.com/microsoft-office/microsoft-office-2024/).
+- [For Live Support](https://mswares.com/)
 - [Microsoft Office Help](https://support.microsoft.com/office)
-- [Microsoft Account](https://account.microsoft.com/)
 
 ## About This Repository
 
